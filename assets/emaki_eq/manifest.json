@@ -1,0 +1,171 @@
+{
+  "width": 3840,
+  "height": 824,
+  "layers": [
+    {
+      "name": "waves_back",
+      "group": "waves",
+      "src": "/assets/emaki_eq/layer_waves_back.png",
+      "px": {
+        "x": 800,
+        "y": 118,
+        "w": 515,
+        "h": 135
+      }
+    },
+    {
+      "name": "waves_left",
+      "group": "waves",
+      "src": "/assets/emaki_eq/layer_waves_left.png",
+      "px": {
+        "x": 365,
+        "y": 242,
+        "w": 665,
+        "h": 315
+      }
+    },
+    {
+      "name": "waves_right",
+      "group": "waves",
+      "src": "/assets/emaki_eq/layer_waves_right.png",
+      "px": {
+        "x": 970,
+        "y": 255,
+        "w": 455,
+        "h": 255
+      }
+    },
+    {
+      "name": "roof_submerged",
+      "group": "structures",
+      "src": "/assets/emaki_eq/layer_roof_submerged.png",
+      "px": {
+        "x": 920,
+        "y": 580,
+        "w": 330,
+        "h": 134
+      }
+    },
+    {
+      "name": "tree_bottom_left",
+      "group": "trees",
+      "src": "/assets/emaki_eq/layer_tree_bottom_left.png",
+      "px": {
+        "x": 580,
+        "y": 452,
+        "w": 770,
+        "h": 262
+      }
+    },
+    {
+      "name": "tree_mid_top",
+      "group": "trees",
+      "src": "/assets/emaki_eq/layer_tree_mid_top.png",
+      "px": {
+        "x": 1510,
+        "y": 120,
+        "w": 408,
+        "h": 215
+      }
+    },
+    {
+      "name": "tree_mid_bottom",
+      "group": "trees",
+      "src": "/assets/emaki_eq/layer_tree_mid_bottom.png",
+      "px": {
+        "x": 1475,
+        "y": 490,
+        "w": 540,
+        "h": 185
+      }
+    },
+    {
+      "name": "trees_willow_top",
+      "group": "trees",
+      "src": "/assets/emaki_eq/layer_trees_willow_top.png",
+      "px": {
+        "x": 2340,
+        "y": 122,
+        "w": 300,
+        "h": 198
+      }
+    },
+    {
+      "name": "house_thatched",
+      "group": "structures",
+      "src": "/assets/emaki_eq/layer_house_thatched.png",
+      "px": {
+        "x": 1848,
+        "y": 135,
+        "w": 422,
+        "h": 210
+      }
+    },
+    {
+      "name": "people_left",
+      "group": "people",
+      "src": "/assets/emaki_eq/layer_people_left.png",
+      "px": {
+        "x": 1618,
+        "y": 345,
+        "w": 342,
+        "h": 152
+      }
+    },
+    {
+      "name": "people_mid",
+      "group": "people",
+      "src": "/assets/emaki_eq/layer_people_mid.png",
+      "px": {
+        "x": 1945,
+        "y": 340,
+        "w": 405,
+        "h": 184
+      }
+    },
+    {
+      "name": "people_front",
+      "group": "people",
+      "src": "/assets/emaki_eq/layer_people_front.png",
+      "px": {
+        "x": 2140,
+        "y": 522,
+        "w": 425,
+        "h": 162
+      }
+    },
+    {
+      "name": "debris_top",
+      "group": "debris",
+      "src": "/assets/emaki_eq/layer_debris_top.png",
+      "px": {
+        "x": 2630,
+        "y": 122,
+        "w": 685,
+        "h": 170
+      }
+    },
+    {
+      "name": "structures_right",
+      "group": "structures",
+      "src": "/assets/emaki_eq/layer_structures_right.png",
+      "px": {
+        "x": 2510,
+        "y": 270,
+        "w": 915,
+        "h": 452
+      }
+    },
+    {
+      "name": "roof_bottom_mid",
+      "group": "debris",
+      "src": "/assets/emaki_eq/layer_roof_bottom_mid.png",
+      "px": {
+        "x": 2295,
+        "y": 632,
+        "w": 300,
+        "h": 90
+      }
+    }
+  ]
+}

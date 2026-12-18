@@ -1,0 +1,105 @@
+{
+  "width": 3840,
+  "height": 1484,
+  "layers": [
+    {
+      "name": "pine_back_top",
+      "group": "trees",
+      "src": "/assets/emaki_fukuhara_cuts/cut2_layer_pine_back_top.png",
+      "px": {
+        "x": 1560,
+        "y": 205,
+        "w": 970,
+        "h": 245
+      }
+    },
+    {
+      "name": "left_group",
+      "group": "people",
+      "src": "/assets/emaki_fukuhara_cuts/cut2_layer_left_group.png",
+      "px": {
+        "x": 0,
+        "y": 505,
+        "w": 525,
+        "h": 615
+      }
+    },
+    {
+      "name": "walkers_carriers",
+      "group": "people",
+      "src": "/assets/emaki_fukuhara_cuts/cut2_layer_walkers_carriers.png",
+      "px": {
+        "x": 485,
+        "y": 665,
+        "w": 465,
+        "h": 555
+      }
+    },
+    {
+      "name": "standing_pair",
+      "group": "people",
+      "src": "/assets/emaki_fukuhara_cuts/cut2_layer_standing_pair.png",
+      "px": {
+        "x": 950,
+        "y": 745,
+        "w": 300,
+        "h": 495
+      }
+    },
+    {
+      "name": "bottom_trio",
+      "group": "people",
+      "src": "/assets/emaki_fukuhara_cuts/cut2_layer_bottom_trio.png",
+      "px": {
+        "x": 1285,
+        "y": 940,
+        "w": 480,
+        "h": 325
+      }
+    },
+    {
+      "name": "monks_center",
+      "group": "people",
+      "src": "/assets/emaki_fukuhara_cuts/cut2_layer_monks_center.png",
+      "px": {
+        "x": 1170,
+        "y": 340,
+        "w": 515,
+        "h": 610
+      }
+    },
+    {
+      "name": "mat_family",
+      "group": "people",
+      "src": "/assets/emaki_fukuhara_cuts/cut2_layer_mat_family.png",
+      "px": {
+        "x": 1580,
+        "y": 445,
+        "w": 1020,
+        "h": 320
+      }
+    },
+    {
+      "name": "pine_fg_left",
+      "group": "trees",
+      "src": "/assets/emaki_fukuhara_cuts/cut2_layer_pine_fg_left.png",
+      "px": {
+        "x": 1875,
+        "y": 695,
+        "w": 695,
+        "h": 550
+      }
+    },
+    {
+      "name": "pine_fg_right",
+      "group": "trees",
+      "src": "/assets/emaki_fukuhara_cuts/cut2_layer_pine_fg_right.png",
+      "px": {
+        "x": 2490,
+        "y": 505,
+        "w": 630,
+        "h": 750
+      }
+    }
+  ]
+}

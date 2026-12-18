@@ -1,0 +1,171 @@
+{
+  "width": 3840,
+  "height": 1484,
+  "layers": [
+    {
+      "name": "river_waves",
+      "group": "waves",
+      "src": "/assets/emaki_fukuhara_cuts/cut1_layer_river_waves.png",
+      "px": {
+        "x": 2290,
+        "y": 785,
+        "w": 1270,
+        "h": 550
+      }
+    },
+    {
+      "name": "left_top_group",
+      "group": "people",
+      "src": "/assets/emaki_fukuhara_cuts/cut1_layer_left_top_group.png",
+      "px": {
+        "x": 0,
+        "y": 380,
+        "w": 420,
+        "h": 390
+      }
+    },
+    {
+      "name": "carriers_walking",
+      "group": "people",
+      "src": "/assets/emaki_fukuhara_cuts/cut1_layer_carriers_walking.png",
+      "px": {
+        "x": 335,
+        "y": 405,
+        "w": 595,
+        "h": 380
+      }
+    },
+    {
+      "name": "red_robed_walker",
+      "group": "people",
+      "src": "/assets/emaki_fukuhara_cuts/cut1_layer_red_robed_walker.png",
+      "px": {
+        "x": 910,
+        "y": 375,
+        "w": 205,
+        "h": 340
+      }
+    },
+    {
+      "name": "standing_pair_mid",
+      "group": "people",
+      "src": "/assets/emaki_fukuhara_cuts/cut1_layer_standing_pair_mid.png",
+      "px": {
+        "x": 1100,
+        "y": 445,
+        "w": 370,
+        "h": 365
+      }
+    },
+    {
+      "name": "top_seated_family",
+      "group": "people",
+      "src": "/assets/emaki_fukuhara_cuts/cut1_layer_top_seated_family.png",
+      "px": {
+        "x": 1835,
+        "y": 180,
+        "w": 710,
+        "h": 280
+      }
+    },
+    {
+      "name": "gate_crowd_upper",
+      "group": "people",
+      "src": "/assets/emaki_fukuhara_cuts/cut1_layer_gate_crowd_upper.png",
+      "px": {
+        "x": 1440,
+        "y": 225,
+        "w": 600,
+        "h": 635
+      }
+    },
+    {
+      "name": "reclining_mid_left",
+      "group": "people",
+      "src": "/assets/emaki_fukuhara_cuts/cut1_layer_reclining_mid_left.png",
+      "px": {
+        "x": 220,
+        "y": 730,
+        "w": 1215,
+        "h": 350
+      }
+    },
+    {
+      "name": "horse_corner",
+      "group": "people",
+      "src": "/assets/emaki_fukuhara_cuts/cut1_layer_horse_corner.png",
+      "px": {
+        "x": 0,
+        "y": 745,
+        "w": 530,
+        "h": 330
+      }
+    },
+    {
+      "name": "blue_robe_walker",
+      "group": "people",
+      "src": "/assets/emaki_fukuhara_cuts/cut1_layer_blue_robe_walker.png",
+      "px": {
+        "x": 1445,
+        "y": 710,
+        "w": 225,
+        "h": 350
+      }
+    },
+    {
+      "name": "riverbank_crowd",
+      "group": "people",
+      "src": "/assets/emaki_fukuhara_cuts/cut1_layer_riverbank_crowd.png",
+      "px": {
+        "x": 1960,
+        "y": 415,
+        "w": 1400,
+        "h": 725
+      }
+    },
+    {
+      "name": "monk_pair_front",
+      "group": "people",
+      "src": "/assets/emaki_fukuhara_cuts/cut1_layer_monk_pair_front.png",
+      "px": {
+        "x": 1785,
+        "y": 855,
+        "w": 255,
+        "h": 380
+      }
+    },
+    {
+      "name": "pine_upper_bough",
+      "group": "trees",
+      "src": "/assets/emaki_fukuhara_cuts/cut1_layer_pine_upper_bough.png",
+      "px": {
+        "x": 2710,
+        "y": 155,
+        "w": 625,
+        "h": 275
+      }
+    },
+    {
+      "name": "pine_upper_trunk",
+      "group": "trees",
+      "src": "/assets/emaki_fukuhara_cuts/cut1_layer_pine_upper_trunk.png",
+      "px": {
+        "x": 2990,
+        "y": 290,
+        "w": 515,
+        "h": 265
+      }
+    },
+    {
+      "name": "pine_bot_left",
+      "group": "trees",
+      "src": "/assets/emaki_fukuhara_cuts/cut1_layer_pine_bot_left.png",
+      "px": {
+        "x": 840,
+        "y": 905,
+        "w": 1080,
+        "h": 425
+      }
+    }
+  ]
+}

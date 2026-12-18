@@ -1,0 +1,83 @@
+{
+  "width": 3840,
+  "height": 1484,
+  "layers": [
+    {
+      "name": "pine_tall_grove",
+      "group": "trees",
+      "src": "/assets/emaki_fukuhara_cuts/cut3_layer_pine_tall_grove.png",
+      "px": {
+        "x": 1140,
+        "y": 195,
+        "w": 1805,
+        "h": 610
+      }
+    },
+    {
+      "name": "left_reclining",
+      "group": "people",
+      "src": "/assets/emaki_fukuhara_cuts/cut3_layer_left_reclining.png",
+      "px": {
+        "x": 0,
+        "y": 585,
+        "w": 395,
+        "h": 495
+      }
+    },
+    {
+      "name": "monks_left",
+      "group": "people",
+      "src": "/assets/emaki_fukuhara_cuts/cut3_layer_monks_left.png",
+      "px": {
+        "x": 335,
+        "y": 540,
+        "w": 450,
+        "h": 535
+      }
+    },
+    {
+      "name": "seated_pair_left",
+      "group": "people",
+      "src": "/assets/emaki_fukuhara_cuts/cut3_layer_seated_pair_left.png",
+      "px": {
+        "x": 725,
+        "y": 535,
+        "w": 300,
+        "h": 405
+      }
+    },
+    {
+      "name": "center_top_circle",
+      "group": "people",
+      "src": "/assets/emaki_fukuhara_cuts/cut3_layer_center_top_circle.png",
+      "px": {
+        "x": 1140,
+        "y": 440,
+        "w": 910,
+        "h": 675
+      }
+    },
+    {
+      "name": "center_lower_recline",
+      "group": "people",
+      "src": "/assets/emaki_fukuhara_cuts/cut3_layer_center_lower_recline.png",
+      "px": {
+        "x": 760,
+        "y": 730,
+        "w": 775,
+        "h": 525
+      }
+    },
+    {
+      "name": "right_trio",
+      "group": "people",
+      "src": "/assets/emaki_fukuhara_cuts/cut3_layer_right_trio.png",
+      "px": {
+        "x": 2235,
+        "y": 790,
+        "w": 700,
+        "h": 440
+      }
+    }
+  ]
+}

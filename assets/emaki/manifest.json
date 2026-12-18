@@ -1,0 +1,116 @@
+{
+  "width": 3840,
+  "height": 1074,
+  "layers": [
+    {
+      "name": "trees_left",
+      "src": "/assets/emaki/layer_trees_left.png",
+      "px": {
+        "x": 766,
+        "y": 337,
+        "w": 868,
+        "h": 538
+      }
+    },
+    {
+      "name": "trees_right",
+      "src": "/assets/emaki/layer_trees_right.png",
+      "px": {
+        "x": 2579,
+        "y": 544,
+        "w": 757,
+        "h": 331
+      }
+    },
+    {
+      "name": "people_standing",
+      "src": "/assets/emaki/layer_people_standing.png",
+      "px": {
+        "x": 1569,
+        "y": 426,
+        "w": 215,
+        "h": 272
+      }
+    },
+    {
+      "name": "person_right",
+      "src": "/assets/emaki/layer_person_right.png",
+      "px": {
+        "x": 1782,
+        "y": 417,
+        "w": 210,
+        "h": 303
+      }
+    },
+    {
+      "name": "people_crouch",
+      "src": "/assets/emaki/layer_people_crouch.png",
+      "px": {
+        "x": 1538,
+        "y": 727,
+        "w": 216,
+        "h": 115
+      }
+    },
+    {
+      "name": "debris_leaves_left",
+      "src": "/assets/emaki/layer_debris_leaves_left.png",
+      "px": {
+        "x": 1335,
+        "y": 254,
+        "w": 288,
+        "h": 103
+      }
+    },
+    {
+      "name": "debris_planks_left",
+      "src": "/assets/emaki/layer_debris_planks_left.png",
+      "px": {
+        "x": 1627,
+        "y": 192,
+        "w": 342,
+        "h": 146
+      }
+    },
+    {
+      "name": "debris_hat",
+      "src": "/assets/emaki/layer_debris_hat.png",
+      "px": {
+        "x": 1995,
+        "y": 222,
+        "w": 112,
+        "h": 47
+      }
+    },
+    {
+      "name": "debris_grate_mid",
+      "src": "/assets/emaki/layer_debris_grate_mid.png",
+      "px": {
+        "x": 2141,
+        "y": 230,
+        "w": 108,
+        "h": 79
+      }
+    },
+    {
+      "name": "debris_cloth",
+      "src": "/assets/emaki/layer_debris_cloth.png",
+      "px": {
+        "x": 2249,
+        "y": 207,
+        "w": 319,
+        "h": 220
+      }
+    },
+    {
+      "name": "debris_planks_right",
+      "src": "/assets/emaki/layer_debris_planks_right.png",
+      "px": {
+        "x": 2579,
+        "y": 256,
+        "w": 311,
+        "h": 96
+      }
+    }
+  ]
+}

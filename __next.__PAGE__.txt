@@ -1,0 +1,27 @@
+1:"$Sreact.fragment"
+2:"/kanjiru-hojoki/_next/static/chunks/3qfy96eoyh-ek.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+5:"/kanjiru-hojoki/_next/static/chunks/3zt_16xndew4w.js"
+6:I[22016,["$2","$5"],""]
+a:"/kanjiru-hojoki/_next/static/chunks/22rt3v3m_h7jj.js"
+b:I[94197,["$2","$a"],"KioskRoot"]
+c:I[97367,["$2"],"OutletBoundary"]
+d:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$2"],"$10"]
+12:"MetadataBoundary"
+13:I[97367,["$2"],"$12"]
+14:I[27201,["$2"],"IconMark"]
+:HL["/kanjiru-hojoki/_next/static/chunks/2jfxqgqlq0b26.css","style"]
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$Lb",null,{}],[["$","script","script-0",{"src":"/kanjiru-hojoki/_next/static/chunks/22rt3v3m_h7jj.js","async":true}]],["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$8"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/kanjiru-hojoki/_next/static/chunks/2jfxqgqlq0b26.css","precedence":"next"}],["$","script","script-0",{"src":"/kanjiru-hojoki/_next/static/chunks/3qfy96eoyh-ek.js","async":true}]],["$","html",null,{"lang":"ja","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","main",null,{"className":"not-found","children":[["$","p",null,{"className":"not-found__seal","aria-hidden":"true","children":"無"}],["$","h1",null,{"children":"この頁は見つかりませんでした"}],["$","p",null,{"children":"展示の入口へお戻りください。"}],["$","$L6",null,{"className":"not-found__link","href":"/","children":"はじめの間へ戻る"}]]}],[]]}]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f6f2e6"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"感じる方丈記 ｜ 平安京の災厄を、絵巻でたどる"}],["$","meta","1",{"name":"description","content":"方丈記に記された平安京の災厄を、絵巻の2.5D表現でたどる展示会用キオスク。治承の辻風、元暦の大地震、養和の飢饉、福原遷都を収録。"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/kanjiru-hojoki/icon.svg?icon.3bv4mgj_y88cf.svg","sizes":"any","type":"image/svg+xml"}],["$","$L14","4",{}]]}]}],null]}],null]}],"p":"$@15","v":null,"s":"$8"}},"a":"$@16","u":"$@17","b":"amLjsacGPVn7m2DB7OOO5"}
+e:null
+8:300
+17:true
+8:C
+16:0
+7:"$undefined"
+15:"$undefined"
+f:"$undefined"
